@@ -1,0 +1,14 @@
+# Python virtual environments
+python.practice/
+.venv/
+venv/
+
+# Python cache
+_pycache_/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# Log files
+*.log
